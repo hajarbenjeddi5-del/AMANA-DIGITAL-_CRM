@@ -1,0 +1,1 @@
+ALTER TABLE `meetings` ADD `event_type` text DEFAULT 'Meeting' NOT NULL;

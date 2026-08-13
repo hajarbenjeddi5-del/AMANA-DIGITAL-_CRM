@@ -1,0 +1,32 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "amana-digital-crm",
+  "compatibility_date": "2026-05-22",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "amana-digital-crm-db",
+      "database_id": "6df2652c-77e5-4635-9bdf-de3e2999a422"
+    }
+  ],
+  
+  "assets": {
+    "not_found_handling": "single-page-application"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "main": "./worker/index.ts",
+  "cache": {
+    "enabled": true
+  },
+  "kv_namespaces": [
+    {
+      "binding": "VINEXT_KV_CACHE",
+      "id": "d33cc168ddca40adb61d5d432ebe69fe"
+    }
+  ]
+}
